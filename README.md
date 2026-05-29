@@ -1,16 +1,70 @@
-## Hi there 👋
+# Hi 👋, I'm Saurabh Chahankar
 
-<!--
-**saurabhchahankar/saurabhchahankar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+* 🎓 MCA Student
+* 💻 Passionate about Web Development
+* 🌱 Currently learning MERN Stack & DSA
+* 🔥 Interested in Frontend and Backend Development
+* ⚡ Building projects to improve my development skills
+* 🎯 Goal: Become a Full Stack Developer and work at top tech companies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* HTML5
+* CSS3
+* JavaScript
+* React.js
+* Tailwind CSS
+
+### Backend
+
+* Node.js
+* Express.js
+
+### Database
+
+* MongoDB
+
+### Tools & Platforms
+
+* Git
+* GitHub
+* VS Code
+* Postman
+
+---
+
+## 📚 Currently Learning
+
+* Backend Development
+* REST APIs
+* Authentication & Authorization
+* Advanced JavaScript
+* Data Structures & Algorithms
+
+---
+
+## 🌟 What I'm Working On
+
+* Full Stack MERN Projects
+* Improving Problem Solving Skills
+* Building Professional Portfolio Projects
+* Learning Industry-Level Development
+
+---
+
+## 📫 Connect With Me
+
+* LinkedIn: www.linkedin.com/in/saurabhchahankar
+* Email: saurabhchahankar@gmail.com
+
+---
+
+## ⚡ Fun Fact
+
+I love learning new technologies and building real-world projects 🚀
